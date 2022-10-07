@@ -1,2 +1,4 @@
 # Funkcionális tesztelés
-# Nemfunkcionális tesztelés
+| Teszteset                  | Leírás                                         | Elvárt kimenet              |
+| :---:                      |    :----:                                      |          :---:              |
+| Felhasználó bejelentkezése | Egy felhasználó bejelentkezik a rendszerbe, helyes adatokkal| Siker                       |
