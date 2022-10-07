@@ -47,10 +47,27 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
     * Pl
 # Threat assessment
 ## Assetek
+### Fizikai Assetek
+* Szerver gépek
+* Adatbázis gépek
+### Emberi Assetek
+* Felhasználók
+* Adminisztrátorok
+* Üzemeltetők
+### Logikai Assetek
+* Felhasználók adatai
+* CAFF fájlok
+* Vásárlások
+* Kommentek
 * Log fájlok
-* Felhasználók adatbázisa
-* CAFF fájlok adatbázisa
-* pl
 ## A támadó modell
 STRIDE keretrendszer szerinti veszélyforrás elemzés:
+| Veszélyforrás típusa   | Példa a kihasználásra | Lehetséges következmény |
+| :---:                  |    :----:         |          :---:              |
+| Spoofing               | Pl                | Pl                          |
+| Tampering              | Pl                | Pl                          |
+| Repudiation            | Pl                | Pl                          |
+| Information disclosure | Pl                | Pl                          |
+| Denial of service      | Pl                | Pl                          |
+| Elevation of privilege | Pl                | Pl                          |
 # Architektúra tervek
