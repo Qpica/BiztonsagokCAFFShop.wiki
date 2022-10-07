@@ -10,7 +10,10 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
 * A rendszerben legyen adminisztrátor felhasználó, aki tud adatokat módosítani, törölni
 ## Biztonsági követelmények
 * ### Bizalmasság
-  * pl
+  * Követelmény leírása:
+    Pl
+  * Követelmény teljesítése:
+    Pl
 * ### Integritás
   * pl
 * ### Elérhetőség
