@@ -10,7 +10,7 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
 * A rendszerben legyen adminisztrátor felhasználó, aki tud adatokat módosítani, törölni
 ## Biztonsági követelmények
 * ### Bizalmasság
-> sfd
+* * f
 * ### Integritás
 * ### Elérhetőség
 * ### Autentikáció
