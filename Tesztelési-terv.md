@@ -1,0 +1,2 @@
+# Funkcionális tesztelés
+# Nemfunkcionális tesztelés
