@@ -12,6 +12,8 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
 * ### Bizalmasság
   * Követelmény leírása:
     Pl
+***
+
   * Követelmény teljesítése:
     Pl
 * ### Integritás
