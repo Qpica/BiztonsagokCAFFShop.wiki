@@ -71,3 +71,4 @@ STRIDE keretrendszer szerinti veszélyforrás elemzés:
 | Denial of service      | Pl                | Pl                          |
 | Elevation of privilege | Pl                | Pl                          |
 # Architektúra tervek
+UML diagrammok az architekturáról
