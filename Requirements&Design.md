@@ -11,21 +11,40 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
 ## Biztonsági követelmények
 * ### Bizalmasság
   * Követelmény leírása:
-    Pl
-***
-
+    * A felhasználók nem láthatják más felhasználók adatait
   * Követelmény teljesítése:
-    Pl
+    * Hozzáférések kezelése
+    * Adatok titkosítása
 * ### Integritás
-  * pl
+  * Követelmény leírása:
+    * Pl
+  * Követelmény teljesítése:
+    * Pl
+    * Pl
 * ### Elérhetőség
-  * pl
+  * Követelmény leírása:
+    * Pl
+  * Követelmény teljesítése:
+    * Pl
+    * Pl
 * ### Autentikáció
-  * pl
+  * Követelmény leírása:
+    * Pl
+  * Követelmény teljesítése:
+    * Pl
+    * Pl
 * ### Autorizáció
-  * pl
+  * Követelmény leírása:
+    * Pl
+  * Követelmény teljesítése:
+    * Pl
+    * Pl
 * ### Auditálás
-  * pl
+  * Követelmény leírása:
+    * Pl
+  * Követelmény teljesítése:
+    * Pl
+    * Pl
 # Threat assessment
 ## Assetek
 * Log fájlok
