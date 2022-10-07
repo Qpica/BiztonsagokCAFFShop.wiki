@@ -2,7 +2,7 @@
 # Követelmények
 ## Funkcionális követelmények
 ## Biztonsági követelmények
-* Bizalmasság
+* ### Bizalmasság
 * Integritás
 * Elérhetőség
 * Autentikáció
