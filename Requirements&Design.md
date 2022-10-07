@@ -10,11 +10,23 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
 * A rendszerben legyen adminisztrátor felhasználó, aki tud adatokat módosítani, törölni
 ## Biztonsági követelmények
 * ### Bizalmasság
-  * f
+  * pl
 * ### Integritás
+  * pl
 * ### Elérhetőség
+  * pl
 * ### Autentikáció
+  * pl
 * ### Autorizáció
+  * pl
 * ### Auditálás
+  * pl
 # Threat assessment
+## Assetek
+* Log fájlok
+* Felhasználók adatbázisa
+* CAFF fájlok adatbázisa
+* pl
+## A támadó modell
+STRIDE keretrendszer szerinti veszélyforrás elemzés:
 # Architektúra tervek
