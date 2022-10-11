@@ -17,34 +17,33 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
     * Adatok titkosítása
 * ### Integritás
   * Követelmény leírása:
-    * Pl
+    * A felhasználók csak olyan adatokat tudnak módosítani, melyhez jogosultságuk van
   * Követelmény teljesítése:
-    * Pl
-    * Pl
+    * Hozzáférések kezelése
 * ### Elérhetőség
   * Követelmény leírása:
-    * Pl
+    * A rendszernek az adminisztrátorok számára mindig elérhetőnek kell lennie
   * Követelmény teljesítése:
-    * Pl
-    * Pl
+    * A rendszer az adminisztrátorok számára egy dedikált, nem publikus API-t kínál, melyhez más nem férhet hozzás
+    * A rendszer éles környezetben egy DOS támadás elleni védelemmel van ellátva
 * ### Autentikáció
   * Követelmény leírása:
-    * Pl
+    * A CAFF fájlok böngészésén kívül, minden tevékenységhez be kell jelentkezni
   * Követelmény teljesítése:
-    * Pl
-    * Pl
+    * Felhasználók azonosítása
+    * JWT Tokenek használata
 * ### Autorizáció
   * Követelmény leírása:
-    * Pl
+    * Minden felhasználó csak a neki jogosult műveleteket tudja elvégezni
   * Követelmény teljesítése:
-    * Pl
-    * Pl
+    * Role Based Access Control implementálása
+    * "Admin" és "User" szerepű felhasználók
 * ### Auditálás
   * Követelmény leírása:
-    * Pl
+    * A rendszeren végzett összes tevékenységet naplózni kell. A naplót senki nem módosíthatja.
   * Követelmény teljesítése:
-    * Pl
-    * Pl
+    * Műveletek naplózása
+    * Napló a rendszer felhasználói számára hozzáférhetetlen helyen való tárolása
 # Threat assessment
 ## Assetek
 ### Fizikai Assetek
