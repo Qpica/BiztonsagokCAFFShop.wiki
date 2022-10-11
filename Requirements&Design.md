@@ -64,11 +64,10 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
 STRIDE keretrendszer szerinti veszélyforrás elemzés:
 | Veszélyforrás típusa   | Példa a kihasználásra | Lehetséges következmény |
 | :---:                  |    :----:         |          :---:              |
-| Spoofing               | Pl                | Pl                          |
-| Tampering              | Pl                | Pl                          |
-| Repudiation            | Pl                | Pl                          |
-| Information disclosure | Pl                | Pl                          |
-| Denial of service      | Pl                | Pl                          |
-| Elevation of privilege | Pl                | Pl                          |
+| Spoofing               | Egy nem adminisztratív felhasználó, adminisztratív felhasználó szerepében próbál eljárni | A felhasználó hozzáférhet olyan adatokohoz, amikhez nem lenne jogosultsága  |
+| Tampering              | Egy támadó ártó szándékkal manipulálja az adatokat | A támadó adatokat szerezhet a rendszerről, ártó adatokat tudhat bevinni |
+| Information disclosure | A felhasználók hozzáfér mások adataihoz | Egy felhasználó láthatja a másik felhasználó vásárlásait |
+| Denial of service      | Egy támadó végtelen ciklusba jutattja az alkalmazást | Egy támadó elérhetetlenné teszi az alkalmazást |
+| Elevation of privilege | Normál felhasználó admin jogosultságokat szerez | Admin jogosultságokkal képes a rendszerben tevékenykedni |
 # Architektúra tervek
 UML diagrammok az architekturáról
