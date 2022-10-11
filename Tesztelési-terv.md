@@ -5,7 +5,7 @@ A rendszer funkcionalitásainak a tesztelése.
 | Felhasználó regisztrációja| Egy felhasználó regisztrál a rendszerbe| Siker                       |
 | Felhasználó bejelentkezése | Egy felhasználó bejelentkezik a rendszerbe, helyes adatokkal| Siker                       |
 # Statikus tesztelés
-Statikus tesztelés egy céleszközzel.
+Statikus tesztelés a SonarQube felhasználásával.
 # Teszteléshez felhasznált módszerek
 * Code Review
 * Manuális tesztelés
