@@ -52,7 +52,7 @@ A normál felhasználók regisztrálhatnak, valamint bejelentkezhetnek a rendsze
 ### Admin
 Az adminisztrátori jogkörökkel, mint például adat törlés, módosítás csak az admin rendelkezik. 
 Fontos, hogy admin felhasználóként nem lehet a rendszerbe regisztrálni, ugyanis így adminisztrátori jogosultságokat bárki szerezhetne a rendszerben.
-###User
+### User
 Minden személy (a normál valamint a speciális jogosultságú admin is) animált képeket böngészhet, tölthet fel, valamint tölthet le.
 
 ![image](https://user-images.githubusercontent.com/60962491/195444494-bf5d4fc7-aa08-45f6-a1ef-a13661339409.png)
