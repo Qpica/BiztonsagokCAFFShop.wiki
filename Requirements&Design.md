@@ -45,8 +45,18 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
     * Műveletek naplózása
     * Napló a rendszer felhasználói számára hozzáférhetetlen helyen való tárolása
 ## Use Casek
-### User
+Két speciális actor-t különböztetünk meg a rendszerünkben, ezek az admin és normál felhasználók.
+
+### NormalUser
+A normál felhasználók regisztrálhatnak, valamint bejelentkezhetnek a rendszerben.
 ### Admin
+Az adminisztrátori jogkörökkel, mint például adat törlés, módosítás csak az admin rendelkezik. 
+Fontos, hogy admin felhasználóként nem lehet a rendszerbe regisztrálni, ugyanis így adminisztrátori jogosultságokat bárki szerezhetne a rendszerben.
+###User
+Minden személy (a normál valamint a speciális jogosultságú admin is) animált képeket böngészhet, tölthet fel, valamint tölthet le.
+
+![image](https://user-images.githubusercontent.com/60962491/195444494-bf5d4fc7-aa08-45f6-a1ef-a13661339409.png)
+
 # Threat assessment
 ## Assetek
 ### Fizikai Assetek
