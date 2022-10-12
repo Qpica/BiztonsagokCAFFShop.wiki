@@ -37,7 +37,7 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
     * Minden felhasználó csak a neki jogosult műveleteket tudja elvégezni
   * Követelmény teljesítése:
     * Role Based Access Control implementálása
-    * "Admin" és "User" szerepű felhasználók
+    * "Admin" és "NormalUser" szerepű felhasználók
 * ### Auditálás
   * Követelmény leírása:
     * A rendszeren végzett összes tevékenységet naplózni kell. A naplót senki nem módosíthatja.
