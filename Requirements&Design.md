@@ -55,7 +55,7 @@ Fontos, hogy admin felhasználóként nem lehet a rendszerbe regisztrálni, ugya
 ### User
 Minden személy (a normál valamint a speciális jogosultságú admin is) animált képeket böngészhet, tölthet fel, valamint tölthet le.
 
-![image](https://user-images.githubusercontent.com/60962491/195444494-bf5d4fc7-aa08-45f6-a1ef-a13661339409.png)
+![image](https://user-images.githubusercontent.com/60962491/195446696-f9452ed3-0986-48cb-ba95-3408ae135d8a.png)
 
 # Threat assessment
 ## Assetek
