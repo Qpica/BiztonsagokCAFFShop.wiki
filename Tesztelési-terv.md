@@ -10,4 +10,3 @@ Statikus tesztelés a SonarQube felhasználásával.
 * Code Review
 * Manuális tesztelés
 * Félautomata tesztelés Postmannel
-* Unit Tesztek
