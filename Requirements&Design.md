@@ -44,6 +44,9 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
   * Követelmény teljesítése:
     * Műveletek naplózása
     * Napló a rendszer felhasználói számára hozzáférhetetlen helyen való tárolása
+## Use Casek
+### User
+### Admin
 # Threat assessment
 ## Assetek
 ### Fizikai Assetek
