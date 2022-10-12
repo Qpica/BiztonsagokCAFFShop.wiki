@@ -74,3 +74,5 @@ STRIDE keretrendszer szerinti veszélyforrás elemzés:
 | Elevation of privilege | Normál felhasználó admin jogosultságokat szerez | Admin jogosultságokkal képes a rendszerben tevékenykedni |
 # Architektúra tervek
 UML diagrammok az architekturáról
+# Szekvencia diagrammok
+Pl
