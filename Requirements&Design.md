@@ -74,26 +74,26 @@ STRIDE keretrendszer szerinti veszélyforrás elemzés:
 | Elevation of privilege | Normál felhasználó admin jogosultságokat szerez | Admin jogosultságokkal képes a rendszerben tevékenykedni |
 # Architektúra tervek
 UML diagrammok az architekturáról
-# Szekvencia diagrammok
+## Szekvencia diagrammok
 
-A felhasználó regisztrál
+### A felhasználó regisztrál
 ![image](https://user-images.githubusercontent.com/60962491/195443650-2ac6e4ef-21ff-47bb-8f0a-d60869bb8c76.png)
 
-A felhasználó belépése
+###A felhasználó belépése
 ![image](https://user-images.githubusercontent.com/60962491/195443438-94212982-696b-4c26-8372-5a01fdf8e19b.png)
 
-A felhasználó hitelesítése
+###A felhasználó hitelesítése
 ![image](https://user-images.githubusercontent.com/60962491/195443147-c68c4445-b1c5-43b3-bbf3-617441f8644c.png)
 
-A felhasználó képeket böngészik
+###A felhasználó képeket böngészik
 ![image](https://user-images.githubusercontent.com/60962491/195442882-2946ed6d-f409-4082-8b4c-3d8bd3acf1dc.png)
 
-A felhasználó képet tölt fel
+###A felhasználó képet tölt fel
 ![image](https://user-images.githubusercontent.com/60962491/195442644-c41db68f-4223-4af9-af36-1d4d21b4b165.png)
 
-A felhasználó képet tölt le
+###A felhasználó képet tölt le
 ![image](https://user-images.githubusercontent.com/60962491/195442351-1b44e22f-0f87-40eb-81d1-c80aafa7dd41.png)
 
-A felhasználó a képhez megjegyzést ír
+###A felhasználó a képhez megjegyzést ír
 ![image](https://user-images.githubusercontent.com/60962491/195441872-74e6420d-4c31-4e13-aa96-5a7bcb387987.png)
 
