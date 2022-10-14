@@ -55,7 +55,8 @@ Fontos, hogy admin felhasználóként nem lehet a rendszerbe regisztrálni, ugya
 ### User
 Minden személy (a normál valamint a speciális jogosultságú admin is) animált képeket böngészhet, tölthet fel, valamint tölthet le.
 
-![image](https://user-images.githubusercontent.com/60962491/195446696-f9452ed3-0986-48cb-ba95-3408ae135d8a.png)
+![image](https://user-images.githubusercontent.com/60962491/195909859-69bb4b07-37af-4898-82e6-f4da0a5e09f3.png)
+
 
 # Threat assessment
 ## Assetek
@@ -97,25 +98,20 @@ UML diagrammok az architekturáról
 ***
 
 ### A felhasználó hitelesítése
-![image](https://user-images.githubusercontent.com/60962491/195443147-c68c4445-b1c5-43b3-bbf3-617441f8644c.png)
-
+![image](https://user-images.githubusercontent.com/60962491/195911013-d6f20516-9ec4-4ee2-900a-19001ff91783.png)
 ***
 
 ### A felhasználó képeket böngészik
-![image](https://user-images.githubusercontent.com/60962491/195442882-2946ed6d-f409-4082-8b4c-3d8bd3acf1dc.png)
-
+![image](https://user-images.githubusercontent.com/60962491/195911593-3d5ab3e2-2303-42da-a7a9-cc622de88716.png)
 ***
 
 ### A felhasználó képet tölt fel
-![image](https://user-images.githubusercontent.com/60962491/195442644-c41db68f-4223-4af9-af36-1d4d21b4b165.png)
-
+![image](https://user-images.githubusercontent.com/60962491/195911862-f84af020-8786-4fbf-a7dd-d527c022f765.png)
 ***
 
 ### A felhasználó képet tölt le
-![image](https://user-images.githubusercontent.com/60962491/195442351-1b44e22f-0f87-40eb-81d1-c80aafa7dd41.png)
-
+![image](https://user-images.githubusercontent.com/60962491/195912909-e849fa69-4563-4a81-a3df-fc3d998ffea8.png)
 ***
 
 ### A felhasználó a képhez megjegyzést ír
-![image](https://user-images.githubusercontent.com/60962491/195441872-74e6420d-4c31-4e13-aa96-5a7bcb387987.png)
-
+![image](https://user-images.githubusercontent.com/60962491/195912713-05cbc78f-e13a-4120-85ef-303440fcecf0.png)
