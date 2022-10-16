@@ -24,11 +24,10 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
   * Követelmény leírása:
     * A rendszernek az adminisztrátorok számára mindig elérhetőnek kell lennie
   * Követelmény teljesítése:
-    * A rendszer az adminisztrátorok számára egy dedikált, nem publikus API-t kínál, melyhez más nem férhet hozzás
     * A rendszer éles környezetben egy DOS támadás elleni védelemmel van ellátva
 * ### Autentikáció
   * Követelmény leírása:
-    * A CAFF fájlok böngészésén kívül, minden tevékenységhez be kell jelentkezni
+    * Minden tevékenységhez be kell jelentkezni a rendszerbe. A rendszer a nem autentikált kéréseket elutasítja.
   * Követelmény teljesítése:
     * Felhasználók azonosítása
     * JWT Tokenek használata
@@ -37,7 +36,7 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
     * Minden felhasználó csak a neki jogosult műveleteket tudja elvégezni
   * Követelmény teljesítése:
     * Role Based Access Control implementálása
-    * "Admin" és "NormalUser" szerepű felhasználók
+    * "Admin" és "User" szerepű felhasználók
 * ### Auditálás
   * Követelmény leírása:
     * A rendszeren végzett összes tevékenységet naplózni kell. A naplót senki nem módosíthatja.
@@ -98,10 +97,12 @@ A rendszer architektúráját a következő ábra mutatja be.
 ![image](https://user-images.githubusercontent.com/71293604/196052471-c003a44b-1e83-4313-855f-be7f712f4104.png)
 
 A rendszer backend és frontend része között egy publikus, az interneten keresztül meghívható API teremt kapcsolatot.
-A <<PublicApi>> címke a következő jelentéssel bír:
-* <<encrypted>>
-* <<integrity>>
-* <<authenticity>> 
+A **PublicApi** címke a következő jelentéssel bír:
+* **encrypted** Minden adat titkosított. A titkosítást a HTTPS protokoll biztosítja.
+* **integrity** Minden adat integritás védelemmel van ellátva. A HTTPS protokoll biztosítja.
+* **authenticity** A szerver azonosítva van az API kommunikációja során. A HTTPS protokoll biztosítja, a rendszer saját tanusítványa álltal.
+
+Az API kéréseket a kérés típusától függően a megfelelő manager komponens dolgozza fel. A kérések minden esetben autentikálva és autorizálva vannak a megfelelő komponensek által. (Az egyetlen kivétel a bejelentkezés, mely esetén nincs értelme az autentikálásnak). Amennyiben a kérés a rendszer által feldolgozandó adatot tartalmaz, azt csak a megfelelő ellenőrzések után végzi el a rendszer, ezzel elkerülve, a különböző injection típusú támadásokat.
 
 ## Szekvencia diagrammok
 
