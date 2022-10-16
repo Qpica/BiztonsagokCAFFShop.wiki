@@ -59,6 +59,14 @@ Minden személy (a normál valamint a speciális jogosultságú admin is) animá
 
 
 # Threat assessment
+A rendszernek a környezetével való kapcsolatát az alábbi ábra szemlélteti.
+
+![image](https://user-images.githubusercontent.com/33380637/196053639-c89d4a2a-1408-44fd-8ee9-d901c706e75e.png)
+
+A rendszer elsődleges hozzáférési pontjait két kontroller (CAFFController és UserController) által publikált API pontok alkotják, melyek az internetről várják a kéréseket. Mivel ezeket az API-kat bárki meghívhatja és használhatja, ezek védelme kiemelten fontos.
+A rendszer elsődleges védelméről a Biztonsági Komponensek (Security Components) gondoskodnak. A felhasználók autentikációja és autorizáziója ezen komponensek feladata. A megvalósítás során JWT Tokeneket használunk, mert ezzel a megoldással egyszerűen lehet kezelni ezeket a lépéseket, valamint nagyon kicsi overhead-et jelent az API-k számára.
+A Logger komponens, minden a rendszer által elvégzett műveletet elment és egy biztonságos tárhelyre ment. A logokat csak olvasni lehet, módosítani nem. Szintén nincsen lehetőség logok manuális felvételére, azok automatikusan készülnek, minden történés esetén.
+A rendszer, az általa használt adatbázisokhoz (ideértve a logok helyét), egy belső hálózaton keresztül fér hozzá. Ez az interfész veszélyes mint a nyílt internet, mivel itt nem kell olyan sokféle támadásra felkészülni (pl. DOS típusú támadások).
 ## Assetek
 ### Fizikai Assetek
 * Szerver gépek
@@ -85,8 +93,15 @@ STRIDE keretrendszer szerinti veszélyforrás elemzés:
 | Elevation of privilege | Normál felhasználó admin jogosultságokat szerez | Admin jogosultságokkal képes a rendszerben tevékenykedni |
 # Architektúra tervek
 ## A rendszer architektúrája
+A rendszer architektúráját a következő ábra mutatja be.
+
 ![image](https://user-images.githubusercontent.com/71293604/196052471-c003a44b-1e83-4313-855f-be7f712f4104.png)
 
+A rendszer backend és frontend része között egy publikus, az interneten keresztül meghívható API teremt kapcsolatot.
+A <<PublicApi>> címke a következő jelentéssel bír:
+* <<encrypted>>
+* <<integrity>>
+* <<authenticity>> 
 
 ## Szekvencia diagrammok
 
