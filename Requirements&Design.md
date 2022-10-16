@@ -84,7 +84,10 @@ STRIDE keretrendszer szerinti veszélyforrás elemzés:
 | Denial of service      | Egy támadó végtelen ciklusba jutattja az alkalmazást | Egy támadó elérhetetlenné teszi az alkalmazást |
 | Elevation of privilege | Normál felhasználó admin jogosultságokat szerez | Admin jogosultságokkal képes a rendszerben tevékenykedni |
 # Architektúra tervek
-UML diagrammok az architekturáról
+## A rendszer architektúrája
+![image](https://user-images.githubusercontent.com/71293604/196052471-c003a44b-1e83-4313-855f-be7f712f4104.png)
+
+
 ## Szekvencia diagrammok
 
 ### A felhasználó regisztrál
