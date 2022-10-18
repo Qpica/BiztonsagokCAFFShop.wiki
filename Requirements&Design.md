@@ -44,13 +44,15 @@ A szoftver valósítson meg egy olyan online áruházat, melyben lehetőség van
     * Műveletek naplózása
     * Napló a rendszer felhasználói számára hozzáférhetetlen helyen való tárolása
 ## Use Casek
-Két speciális actor-t különböztetünk meg a rendszerünkben, ezek az admin és normál felhasználók.
+Két speciális actor-t különböztetünk meg a rendszerünkben, ezek az Adminisztrátor ("Admin") és Normál ("User") felhasználók.
 
 ### NormalUser
-A normál felhasználók regisztrálhatnak, valamint bejelentkezhetnek a rendszerben.
+A normál felhasználók regisztrálhatnak, valamint bejelentkezhetnek a rendszerbe. Bejelentkezés után, láthatják a feltöltött CAFF Képeket, kereshetnek közöttük, fel- és letölthetnek képeket, valamint kommenteket fűzhetnek hozzájuk.
+
 ### Admin
-Az adminisztrátori jogkörökkel, mint például adat törlés, módosítás csak az admin rendelkezik. 
-Fontos, hogy admin felhasználóként nem lehet a rendszerbe regisztrálni, ugyanis így adminisztrátori jogosultságokat bárki szerezhetne a rendszerben.
+Az adminisztrátor felhasználók, speciális adminisztratív jogosultságokkal rendelkeznek. Nem lehet regisztrálni adminisztrátori felhasználót, azt csak normál felhasználóként lehet megtenni.
+Az adminisztrátor felhasználók a reisztráción kívül minden Normál felhasználói UseCase-el rendelkeznek, valamint képesek a képek árának a módosítására, a kép törlésére, valamint más felhasználóknak a törlésére.
+
 ### User
 Minden személy (a normál valamint a speciális jogosultságú admin is) animált képeket böngészhet, tölthet fel, valamint tölthet le.
 
