@@ -84,14 +84,14 @@ A rendszer, az általa használt adatbázisokhoz (ideértve a logok helyét), eg
 * Log fájlok
 ## A támadó modell
 STRIDE keretrendszer szerinti veszélyforrás elemzés:
-| Veszélyforrás típusa   | Példa a kihasználásra | Lehetséges következmény |
+| Veszélyforrás típusa   | Veszélyforrás leírása | Abuse Case |
 | :---:                  |    :----:         |          :---:              |
-| Spoofing               | Egy nem adminisztratív felhasználó, adminisztratív felhasználó szerepében próbál eljárni | A felhasználó hozzáférhet olyan adatokohoz, amikhez nem lenne jogosultsága  |
-| Tampering              | Egy támadó ártó szándékkal manipulálja az adatokat | A támadó adatokat szerezhet a rendszerről, ártó adatokat tudhat bevinni |
-| Repudiation | Egy támadó ráveszi a rendszert, hogy az általa végzett műveleteket más nevében naplózza | Nem lehetséges a logokból megállapítani ki és mit csinált a rendszerben |
-| Information disclosure | A felhasználók hozzáfér mások adataihoz | Egy felhasználó láthatja a másik felhasználó vásárlásait |
-| Denial of service      | Egy támadó végtelen ciklusba jutattja az alkalmazást | Egy támadó elérhetetlenné teszi az alkalmazást |
-| Elevation of privilege | Normál felhasználó admin jogosultságokat szerez | Admin jogosultságokkal képes a rendszerben tevékenykedni |
+| Spoofing               | A támadó egy másik felhasználó nevében lép be a rendszerbe | A támadó lopott bejelntkezési adatokkal másnak adja ki magát |
+| Tampering              | A támadó módosítja CAFF fájlok adatait | A támadó megváltoztatja egy CAFF fájl árát |
+| Repudiation | A támadó olyan műveleteket hajt végre a rendszeren amiket utána nem lehet nyomon követni | A támadó kitöröl egy másik felhasználót, tevékenysége utána nem látszik a rendszerben |
+| Information disclosure | A támadó hozzáfér más felhasználók adataihoz | A támadó hozzáfér egy másik felhasználó vásárlási előzményeihez |
+| Denial of service      | A támadó elérhetetlenné teszi az alkalmazást | A támadó végtelen ciklusba jutattja az alkalmazást |
+| Elevation of privilege | A támadó adminisztratív jogosultságokat szerez | A támadó kitöröl egy CAFF fájlt |
 # Architektúra tervek
 ## A rendszer architektúrája
 A rendszer architektúráját a következő ábra mutatja be.
