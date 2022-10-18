@@ -62,7 +62,7 @@ Minden személy (a normál valamint a speciális jogosultságú admin is) animá
 # Threat assessment
 A rendszernek a környezetével való kapcsolatát az alábbi ábra szemlélteti.
 
-![image](https://user-images.githubusercontent.com/33380637/196053639-c89d4a2a-1408-44fd-8ee9-d901c706e75e.png)
+![image](https://user-images.githubusercontent.com/33380637/196516789-f8d57286-422c-48d3-9f8d-680107038596.png)
 
 A rendszer elsődleges hozzáférési pontjait két kontroller (CAFFController és UserController) által publikált API pontok alkotják, melyek az internetről várják a kéréseket. Mivel ezeket az API-kat bárki meghívhatja és használhatja, ezek védelme kiemelten fontos.
 A rendszer elsődleges védelméről a Biztonsági Komponensek (Security Components) gondoskodnak. A felhasználók autentikációja és autorizáziója ezen komponensek feladata. A megvalósítás során JWT Tokeneket használunk, mert ezzel a megoldással egyszerűen lehet kezelni ezeket a lépéseket, valamint nagyon kicsi overhead-et jelent az API-k számára.
