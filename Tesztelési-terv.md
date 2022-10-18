@@ -1,5 +1,5 @@
 # Funkcionális tesztelés
-A rendszer funkcionalitásainak a tesztelése.
+A rendszer funkcionalitásainak a tesztelése. A tesztesetek a fejlesztés során bővülhetnek még.
 | Teszteset                  | Leírás                                         | Elvárt kimenet              |
 | :---                      |    :----                                      |          :---              |
 | Felhasználó regisztrációja a rendszerbe.| A felhasználó megadja a regisztrációs adatait a rendszernek.| Felhasználóduplikáció és a helyes adatok ellenőrzése után a rendszer beregisztrálja a felhasználót és ezután logolás is történik.                      |
