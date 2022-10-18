@@ -131,7 +131,7 @@ Az API kéréseket a kérés típusától függően a megfelelő manager kompone
 ***
 
 ### A felhasználó képet tölt le
-![image](https://user-images.githubusercontent.com/60962491/195912909-e849fa69-4563-4a81-a3df-fc3d998ffea8.png)
+![image](https://user-images.githubusercontent.com/60962491/196521765-014164e9-b812-4e92-8f47-6dec4093ceeb.png)
 ***
 
 ### A felhasználó a képhez megjegyzést ír
