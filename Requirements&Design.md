@@ -66,7 +66,7 @@ A rendszernek a környezetével való kapcsolatát az alábbi ábra szemlélteti
 
 A rendszer elsődleges hozzáférési pontjait két kontroller (CAFFController és UserController) által publikált API pontok alkotják, melyek az internetről várják a kéréseket. Mivel ezeket az API-kat bárki meghívhatja és használhatja, ezek védelme kiemelten fontos. A kontrollerek a kéréseket a megfelelő menedzser komponens felé továbbítják, ha felhasználók adataihoz címzett a kérés a UserManager komponens felé, ha CAFF fájlok (ideértve magát a CAFF fájlt, az egyéb adatokat pl. az ára és a hozzáfűzött kommenteket) adataihoz címzett akkor a CAFFManager komponens felé.
 A CAffManagerrel valósítjuk meg a CAFF fájlok feldolgozását, parsolását.
-A rendszer elsődleges védelméről a Biztonsági Komponensek (SecurityContextChecker) gondoskodnak. A felhasználók autentikációja és autorizáziója ezen komponensek feladata. A megvalósítás során JWT Tokeneket használunk, mert ezzel a megoldással egyszerűen lehet kezelni ezeket a lépéseket, valamint nagyon kicsi overhead-et jelent az API-k számára.
+A rendszer elsődleges védelméről a Biztonsági Komponensek (SecurityContextChecker) gondoskodnak. A felhasználók autentikációja és autorizációja ezen komponensek feladata. A megvalósítás során JWT Tokeneket használunk, mert ezzel a megoldással egyszerűen lehet kezelni ezeket a lépéseket, valamint nagyon kicsi overhead-et jelent az API-k számára.
 A Logger komponens, minden a rendszer által elvégzett műveletet elment és egy biztonságos tárhelyre ment. A logokat csak olvasni lehet, módosítani nem. Szintén nincsen lehetőség logok manuális felvételére, azok automatikusan készülnek, minden történés esetén.
 A rendszer, az általa használt adatbázisokhoz (ideértve a logok helyét), egy belső hálózaton keresztül fér hozzá. Ez az interfész veszélyes mint a nyílt internet, mivel itt nem kell olyan sokféle támadásra felkészülni (pl. DOS típusú támadások).
 ## Assetek
@@ -87,7 +87,7 @@ A rendszer, az általa használt adatbázisokhoz (ideértve a logok helyét), eg
 STRIDE keretrendszer szerinti veszélyforrás elemzés:
 | Veszélyforrás típusa   | Veszélyforrás leírása | Abuse Case |
 | :---:                  |    :----:         |          :---:              |
-| Spoofing               | A támadó egy másik felhasználó nevében lép be a rendszerbe | A támadó lopott bejelntkezési adatokkal másnak adja ki magát |
+| Spoofing               | A támadó egy másik felhasználó nevében lép be a rendszerbe | A támadó lopott bejelentkezési adatokkal másnak adja ki magát |
 | Tampering              | A támadó módosítja CAFF fájlok adatait | A támadó megváltoztatja egy CAFF fájl árát |
 | Repudiation | A támadó olyan műveleteket hajt végre a rendszeren amiket utána nem lehet nyomon követni | A támadó kitöröl egy másik felhasználót, tevékenysége utána nem látszik a rendszerben |
 | Information disclosure | A támadó hozzáfér más felhasználók adataihoz | A támadó hozzáfér egy másik felhasználó vásárlási előzményeihez |
