@@ -15,9 +15,6 @@ A rendszer funkcionalitásainak a tesztelése. A tesztesetek a fejlesztés sorá
 A statikus tesztelési feladatokat a SonarQube segítségével végezzük el. Ez nem csak a coding standar betartását segíti, de a beépített security check segítségével sok olyan sérülékenységet is előre kijavíthatunk (bele se implementálunk), melyek később komoly biztonsági kockázatokat hordoznak magukban.
 Ilyen pl. SQL Injection sérülékenység, broken authentication vagy insecure logging. A dependencyk vizsgálatával, pedig kiszűrhetjük az olyan modulok használatát, melyek ismert sérülékenységeket tartalmaznak. Ebben az esetben frissebb verziójú vagy más modult használunk.
 Az implementáció során a statikus elemző által kimutatott összes biztonsági sérülékenységet, bugot javítunk, nem kerülhet ki éles környezetbe olyan kód, mely ilyen típusú, ismert hibákat tartalmaz. A "code smell" típusú hibák manuális elemzés után, megfelelő indok esetén benne maradhatnak, amennyiben a rendszer biztonságát nem veszélyeztetik.
-# Teszteléshez felhasznált módszerek
-* Code Review
-* Manuális tesztelés
-* Félautomata tesztelés Postmannel
-# C++ Parser dinamikus tesztelése
-A natív komponens dinamikus analíziséhez a Valgrind elemző szoftvert fogjuk használni. Segítségével különböző memória menedzsment hibákat tudunk felfedezni, melyek adott esetben a program összeomlásához vezetnek, vagy lehetővé tehetik rosszindulatú kódok futtatását. (pl. Nem felszabadított területre injektált kód futtatása)
+# Natív CAFF Parser dinamikus tesztelése
+A natív komponens dinamikus analíziséhez a **Valgrind** elemző szoftvert fogjuk használni. Segítségével különböző memória menedzsment hibákat tudunk felfedezni, melyek adott esetben a program összeomlásához vezetnek, vagy lehetővé tehetik rosszindulatú kódok futtatását. (pl. Nem felszabadított területre injektált kód futtatása)
+A fejlesztés során a dinamikus tesztelés által kimutatott összes memória kezelési hibát javítjuk, csak az elemző szoftver által biztonságosnak mutatott kód kerülhet ki éles környezetbe.
