@@ -18,4 +18,5 @@ Ilyen pl. SQL Injection sérülékenység, broken authentication vagy insecure l
 * Code Review
 * Manuális tesztelés
 * Félautomata tesztelés Postmannel
-# C++Parser dinamikus tesztelése
+# C++ Parser dinamikus tesztelése
+A natív komponens dinamikus analíziséhez a Valgrind elemző szoftvert fogjuk használni. Segítségével különböző memória menedzsment hibákat tudunk felfedezni, melyek adott esetben a program összeomlásához vezetnek, vagy lehetővé tehetik rosszindulatú kódok futtatását. (pl. Nem felszabadított területre injektált kód futtatása)
