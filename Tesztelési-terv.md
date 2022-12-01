@@ -17,6 +17,26 @@ Ilyen pl. SQL Injection sérülékenység, broken authentication vagy insecure l
 Az implementáció során a statikus elemző által kimutatott összes biztonsági sérülékenységet, bugot javítunk, nem kerülhet ki éles környezetbe olyan kód, mely ilyen típusú, ismert hibákat tartalmaz. A "code smell" típusú hibák manuális elemzés után, megfelelő indok esetén benne maradhatnak, amennyiben a rendszer biztonságát nem veszélyeztetik.
 ## Sonarqube eredménye
 A Sonarqube-t egyszerűen futtattuk docker segítségével majd pedig a projektben apró konfigurálások után (build.gradle) lehetett is használni. Az eredmény a következő lett:
+![](https://github.com/Qpica/BiztonsagokCAFFShop/blob/main/Docs/wikiImages/sonarResultOverview.JPG)
+Látszódik, hogy 27 bugot talált a sonar illetve egy vulnerability-t, ami számunkra különösen fontos. Ezen kívül 114 Code Smells-t talált. Mindezt 1800 kódsoron belül.
+
+Az összes bug egy "figyelmetlenséghez" köthető: Egy változó értéke nem lett ellenőrizve, hogy null-e, mielőtt hivatkoztak annak a változó értékére:
+![](https://github.com/Qpica/BiztonsagokCAFFShop/blob/main/Docs/wikiImages/oneBug.JPG)
+Ezt valóban érdemes megtenni, hiszen null érték esetén komoly gondokat okozhat. Többfajta bug-ot nem talált a sonar.
+
+Egy vulnerability volt, mégpedig egy hardcoded secret:
+![](https://github.com/Qpica/BiztonsagokCAFFShop/blob/main/Docs/wikiImages/vulnerability.JPG)
+![](https://github.com/Qpica/BiztonsagokCAFFShop/blob/main/Docs/wikiImages/vulnerability2.JPG)
+A sonar erre egy bővebb leírást is ad, miért tartja sebezhetőnek a programot emiatt:
+![](https://github.com/Qpica/BiztonsagokCAFFShop/blob/main/Docs/wikiImages/why.JPG)
+
+A megoldás erre a problémára az lenne, hogy egy külön fájlban tároljuk a titkot (jelszót). Aki pedig szeretne ehhez a jelszóhoz hozzáférni, hozzáférést kell biztosítani a fájlhoz.
+
+Végezetül 114db Code Smells-t talált a sonar. Ezeknek a megítélése elég szubjektív, viszont van egy két jaavaslat amit érdemes megfogadni, viszont hiba általában nem származik belőle. Például jelezte a sonar, hogy feleslegesen hívtunk .toString() metódust egy változón, ugyanis az alapból Stringgel tér vissza:
+![](https://github.com/Qpica/BiztonsagokCAFFShop/blob/main/Docs/wikiImages/codeSmell.JPG)
+
+Összességében nagy hibát szerencsére nem talált a sonar, de mindenképpen hasznos volt lefuttatni és ellenőrizni. 
+
 
 # Natív CAFF Parser dinamikus tesztelése
 A natív komponens dinamikus analíziséhez a **Valgrind** elemző szoftvert fogjuk használni. Segítségével különböző memória menedzsment hibákat tudunk felfedezni, melyek adott esetben a program összeomlásához vezetnek, vagy lehetővé tehetik rosszindulatú kódok futtatását. (pl. Nem felszabadított területre injektált kód futtatása)
