@@ -49,11 +49,13 @@ Az integrációs tesztelést a Postman segítségével végeztük. A következő
 | Endpoint URL               | Paraméterek                                       | Válasz             |
 | :---                      |    :----                                      |          :---              |
 | POST localhost:8443/api/users/register| username, password| Username, roles (lista)                      |
-| Felhasználó bejelentkezése a rendszerbe helytelen adatokkal | Egy felhasználó helytelen felhasználói adatok megadásával bejelentkezik a rendszerbe. | A felhasználó létezése az adatok helyességének ellenőrzése után a rendszer (logolás után) helytelen adatok miatt nem ad vissza tokent. (tehát **semmit** nem ad vissza) |
-| Felhasználó bejelentkezése a rendszerbe helyes adatokkal |  Egy felhasználó helyes felhasználói adatok megadásával bejelentkezik a rendszerbe.| A felhasználó létezése az adatok helyességének ellenőrzése után a rendszer logol majd visszaad egy tokent a felhasználónak.                     |
-| Felhasználó hitelesítése | Felhasználó által beadott token ellenőrzése. | Token helyességétől függetlenül visszaad egy státuszt. Helyes token esetén engedélyezett a belépés, helytelen token esetén a belépést elutasítja a rendszer. Logolás történik mindeközben.                       |
-| Helyes kép feltöltése a felhasználó által. (miután bejelentkezett) | Egy felhasználó feltölt egy helyes képet a rendszerbe.| Hitelesítés és a beküldött adat(kép) ellenőrzése után a hitelesítés és az adat is megfelel a követelményeknek, ezért a rendszer feltölti a képet és visszaad egy kép ID-t. Az eseményeket logolja.       |
-| Helytelen kép feltöltése a felhasználó által. (miután bejelentkezett) | Egy felhasználó feltölt egy helytelen "képet" a rendszerbe.| Hitelesítés és a beküldött adat ellenőrzése után a rendszer az adat ellenőrzése során nem találta a feltöltött adatot(képet) helyesnek, ezért hibaüzenettel válaszol. A hiba logolása megtörténik. |
-| Létező kép letöltése a felhasználó által. | A felhasználó bejelentkezés után letölt egy, a rendszerben létező képet. | A felhasználó bejelentkezik. Ha helytelen a bejelenkezés akkor a rendszer nem enged képet letölteni. Felhasználó a hitelesítési tokennel és az imageId-val képet tölt le. Ha a token valid és az imageId létezik, a válasz tartalmazza a képet raw adat formában. A letöltés logolásra kerül. |
-| Nem létező kép letöltése a felhasználó által. | A felhasználó bejelentkezés után le szeretne tölteni egy nem létező ID-val rendelkező képet. | A felhasználó bejelentkezik. Ha helytelen a bejelenkezés akkor a rendszer nem enged képet letölteni. Felhasználó a hitelesítési tokennel és az imageId-val képet szeretne letölteni, azonban a rendszer nem talál ilyen ID-val rendelkező képet, így hibaüzenettel visszatér. A hibáról log készül.|
-| Megjegyzés írása. | A felhasználó bejelentkezés után megjegyzést ír egy adott képhez. | A felhasználó bejelentkezik. Ha helytelen a bejelenkezés akkor a rendszer nem enged megjegyzést írni. Felhasználó a megjegyzéssel és az imageId-val megjegyzést szeretne írni az adott ID-val rendelkező képhez. Ha létezik kép ilyen ID-val akkor feltölti a megjegyzést a képhez és válasszal visszatér. Az eseményekről log készül. |
+| POST localhost:8443/api/users/login | username, password | Access token, Refresh token |
+| GET localhost:8443/api/users/ |  - | Felhasználók listája, a következő adatokkal: username, roles(lista), links(url, amelyen elérhető a user)            |
+| GET localhost:8443/api/users/admin | - | Adatok az adminról: username, roles(lista), links(lista)                     |
+| DELETE localhost:8443/api/users/{username} | - | - |
+| POST localhost:8443/api/caffPictures | title, description, caff file, ownerUserName, price| title, description, owner(username, roles), price, caffData (preview, fixelenkénti leírás) |
+| POST localhost:8443/api/caffPictures/{id}/buy | - | - (200 OK) |
+| POST localhost:8443/api/caffPictures/{id}/comments | comment_value | - (200 OK)|
+| PUT localhost:8443/api/caffPictures/{id}/ | updatelni kívánt érték. pl. price | title, description, commentList (commment value, username), owner(username, roles), price, caffData (preview, fixelenkénti leírás) |
+| DELETE localhost:8443/api/caffPictures/{id}/ | - | - (204 No Content) |
+| GET localhost:8443/api/caffPictures/{id}/ | - | full caff data |
