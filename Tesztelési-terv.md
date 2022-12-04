@@ -47,4 +47,4 @@ A fejlesztés során a dinamikus tesztelés által kimutatott összes memória k
 Az integrációs tesztelést a Postman segítségével végeztük. A következő táblázatban az egyes endpointok láthatók, a típusával, a hozzájuk tartozó paraméterekkel és az visszaadott válasszal együtt.
 
 | Típus                 | Endpoint URL                                        | Paraméterek          | Kapott eredmény |
-| :---                      |    :----                                      |          :---              | |
+| :---                      |    :----                                      |          :---              | jjj|
