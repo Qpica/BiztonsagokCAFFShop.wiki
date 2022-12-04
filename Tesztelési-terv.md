@@ -52,7 +52,7 @@ Az integrációs tesztelést a Postman segítségével végeztük. A következő
 | POST localhost:8443/api/users/login | username, password | Access token, Refresh token |
 | GET localhost:8443/api/users/ |  - | Felhasználók listája, a következő adatokkal: username, roles(lista), links(url, amelyen elérhető a user)            |
 | GET localhost:8443/api/users/admin | - | Adatok az adminról: username, roles(lista), links(lista)                     |
-| DELETE localhost:8443/api/users/{username} | - | - |
+| DELETE localhost:8443/api/users/{username} | - | - (204 No Content) |
 | POST localhost:8443/api/caffPictures | title, description, caff file, ownerUserName, price| title, description, owner(username, roles), price, caffData (preview, fixelenkénti leírás) |
 | POST localhost:8443/api/caffPictures/{id}/buy | - | - (200 OK) |
 | POST localhost:8443/api/caffPictures/{id}/comments | comment_value | - (200 OK)|
