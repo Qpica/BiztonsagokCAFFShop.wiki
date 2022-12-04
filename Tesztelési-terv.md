@@ -41,3 +41,10 @@ Végezetül 114db Code Smells-t talált a sonar. Ezeknek a megítélése elég s
 # Natív CAFF Parser dinamikus tesztelése
 A natív komponens dinamikus analíziséhez a **Valgrind** elemző szoftvert fogjuk használni. Segítségével különböző memória menedzsment hibákat tudunk felfedezni, melyek adott esetben a program összeomlásához vezetnek, vagy lehetővé tehetik rosszindulatú kódok futtatását. (pl. Nem felszabadított területre injektált kód futtatása)
 A fejlesztés során a dinamikus tesztelés által kimutatott összes memória kezelési hibát javítjuk, csak az elemző szoftver által biztonságosnak mutatott kód kerülhet ki éles környezetbe.
+
+# Integrációs tesztelés
+
+Az integrációs tesztelést a Postman segítségével végeztük. A következő táblázatban az egyes endpointok láthatók, a típusával, a hozzájuk tartozó paraméterekkel és az visszaadott válasszal együtt.
+
+| Típus                 | Endpoint URL                                        | Paraméterek          | Kapott eredmény |
+| :---                      |    :----                                      |          :---              | |
