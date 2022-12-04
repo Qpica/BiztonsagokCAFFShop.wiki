@@ -39,8 +39,18 @@ Végezetül 114db Code Smells-t talált a sonar. Ezeknek a megítélése elég s
 
 
 # Natív CAFF Parser dinamikus tesztelése
-A natív komponens dinamikus analíziséhez a **Valgrind** elemző szoftvert fogjuk használni. Segítségével különböző memória menedzsment hibákat tudunk felfedezni, melyek adott esetben a program összeomlásához vezetnek, vagy lehetővé tehetik rosszindulatú kódok futtatását. (pl. Nem felszabadított területre injektált kód futtatása)
-A fejlesztés során a dinamikus tesztelés által kimutatott összes memória kezelési hibát javítjuk, csak az elemző szoftver által biztonságosnak mutatott kód kerülhet ki éles környezetbe.
+A natív komponens dinamikus analíziséhez a **Valgrind** elemző szoftvert használtuk. Segítségével különböző memória menedzsment hibákat tudunk felfedezni, melyek adott esetben a program összeomlásához vezetnek, vagy lehetővé tehetik rosszindulatú kódok futtatását. (pl. Nem felszabadított területre injektált kód futtatása)
+A fejlesztés során a dinamikus tesztelés által nem sikerült hibát találni a rendszerben. Mivel modern c++ban nincs szükség new hívásra, így ez az eredmény várható volt. Sajnos a Valgrind a hibák hiányát kimenet hiányával jutalmazza így csak a következő képet tudjuk mutatni a tesztelésről:
+
+![üres valgrind kimenet](https://user-images.githubusercontent.com/57264039/205517955-eb8c0f99-f6d4-4821-bc0b-56534b09647c.png)
+
+illetve sikerült találni egy xml kimenetet is a futásról: 
+
+![valgrind xml](https://user-images.githubusercontent.com/57264039/205517997-ae63e74e-a7da-4544-87dc-01d77cf675a5.png)
+
+Ahogy itt is látszik, nincs egyetlen error sem a kimenetben.
+
+_Elképzelhető, hogy valami rosszul volt configolva a kimenethez - azonban egy `new int[234];` hívás rögtön kimenetet generált futáskor így feltételezem hogy a valgrind ux hibája hogy nem ad visszajelzést a hibamentes kódról._
 
 # Integrációs tesztelés
 
