@@ -44,11 +44,11 @@ A fejlesztés során a dinamikus tesztelés által kimutatott összes memória k
 
 # Integrációs tesztelés
 
-Az integrációs tesztelést a Postman segítségével végeztük. A következő táblázatban az egyes endpointok láthatók, a típusával, a hozzájuk tartozó paraméterekkel és az visszaadott válasszal együtt.
+Az integrációs tesztelést a Postman segítségével végeztük. A következő táblázatban az egyes endpointok láthatók, a típusával, a hozzájuk tartozó paraméterekkel és az visszaadott válasszal együtt. Mindegyik endpointhoz szükséges autorizáció, ezt **bearer token** segítségével oldjuk meg.
 
-| Teszteset                  | Leírás                                         | Elvárt kimenet              |
+| Endpoint URL               | Paraméterek                                       | Válasz             |
 | :---                      |    :----                                      |          :---              |
-| Felhasználó regisztrációja a rendszerbe.| A felhasználó megadja a regisztrációs adatait a rendszernek.| Felhasználóduplikáció és a helyes adatok ellenőrzése után a rendszer beregisztrálja a felhasználót és ezután logolás is történik.                      |
+| POST localhost:8443/api/users/register| username, password| Username, roles (lista)                      |
 | Felhasználó bejelentkezése a rendszerbe helytelen adatokkal | Egy felhasználó helytelen felhasználói adatok megadásával bejelentkezik a rendszerbe. | A felhasználó létezése az adatok helyességének ellenőrzése után a rendszer (logolás után) helytelen adatok miatt nem ad vissza tokent. (tehát **semmit** nem ad vissza) |
 | Felhasználó bejelentkezése a rendszerbe helyes adatokkal |  Egy felhasználó helyes felhasználói adatok megadásával bejelentkezik a rendszerbe.| A felhasználó létezése az adatok helyességének ellenőrzése után a rendszer logol majd visszaad egy tokent a felhasználónak.                     |
 | Felhasználó hitelesítése | Felhasználó által beadott token ellenőrzése. | Token helyességétől függetlenül visszaad egy státuszt. Helyes token esetén engedélyezett a belépés, helytelen token esetén a belépést elutasítja a rendszer. Logolás történik mindeközben.                       |
